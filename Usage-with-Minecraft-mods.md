@@ -17,5 +17,8 @@ Data | GA dimension | Description
 language | Acquisition Site | The currently chosen language of the user in Minecraft, or `server` if the event is sent from a server.
 architecture | Acquisition Ad Group | The architecture the user's system has. For example `amd64` or `x86`
 operating system | Acquisition Ad | The general operating system name that the game is running on, `Windows 10` or `Linux` for example.
+os version | Acquisition Campaign | The version of the used operating system.
+java version | Acquisition Publisher | The Java version that is used by this user
+server or client | Acquisition Keyword | Whether the game is running on a dedicated MC server or not.
 
 _(If you want to check it yourself, you can take a look at the [ActivityReportTickEventHandler](https://github.com/NPException42/GameAnalyticsAPI/blob/master/src/main/java/de/npe/gameanalytics/minecraft/ActivityReportTickEventHandler.java))_
