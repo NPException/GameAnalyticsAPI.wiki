@@ -1,0 +1,13 @@
+_Everytime I write **GA** in this wiki, I am talking about the free game analytics service [GameAnalytics.com](http://www.gameanalytics.com/)._
+
+# What is tracked by default?
+
+By default, only a user activity event is logged every 10 seconds for every registered MCSimpleAnalytics instance.
+
+Since there is no way (with *GA*'s REST API v1) to keep track of user data that might interst us as modders, I am abusing some fields from the user event, that were intended for collecting ad statistics instead. Here is which data is sent and which *GA* "dimensions" are filled with that data:
+
+Data | GA dimension | Description
+-----|--------------|------------
+language | Acquisition Site | The currently chosen language of the user in Minecraft, or `server` if the event is sent from a server.
+
+_(If you want to check it yourself, you can take a look at the [ActivityReportTickEventHandler](https://github.com/NPException42/GameAnalyticsAPI/blob/master/src/main/java/de/npe/gameanalytics/minecraft/ActivityReportTickEventHandler.java))_
