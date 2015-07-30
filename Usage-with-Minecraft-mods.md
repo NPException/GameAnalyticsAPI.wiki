@@ -2,7 +2,9 @@ _Everytime I write **GA** in this wiki, I am talking about the free game analyti
 
 # How are events collected and sent?
 
-All events are collected in RAM over the period of 10 seconds and then sent in batch to **GA**.
+All events are collected in RAM over the period of 10 seconds and then sent in batches per game-key & secret-key pair to **GA**. That batch sending is to keep the impact on the users bandwith as low as possible.
+
+The sending of events is done by a background thread, so that it does not keep the game from ticking. Critical error events are an exception to the batch sending; they are sent imidiately by a seperate background thread.
 
 # What is tracked by default?
 
